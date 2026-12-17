@@ -1,13 +1,13 @@
 # Sitemap Scout Results
 
-Generated: 2026-12-16T17:39:01.967Z
+Generated: 2026-12-17T13:51:58.691Z
 
 ## Overview
 
 | Site | Sitemap URLs | Sampled | With JSON-LD | Top types |
 | --- | ---: | ---: | ---: | --- |
 | https://www.weworkremotely.com | 0 | 0 | 0 | - |
-| https://remoteok.com | 19902 | 12 | 12 | Organization (12), Product (12) |
+| https://remoteok.com | 19909 | 12 | 12 | Organization (12), Product (12) |
 
 ## https://www.weworkremotely.com
 
@@ -28,8 +28,8 @@ Generated: 2026-12-16T17:39:01.967Z
 ## https://remoteok.com
 
 - Sitemap: `https://remoteok.com/sitemap.xml`
-- Sitemap URLs found: 19902
-- URLs after include filter: 19902
+- Sitemap URLs found: 19909
+- URLs after include filter: 19909
 - Pages sampled: 12
 - Pages with JSON-LD: 12
 - Sitemap index files parsed: 1

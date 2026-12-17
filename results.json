@@ -1,6 +1,6 @@
 {
   "tool": "sitemap-scout",
-  "generatedAt": "2026-12-16T17:39:01.967Z",
+  "generatedAt": "2026-12-17T13:51:58.691Z",
   "node": "v22.23.5",
   "sites": [
     {
@@ -26,8 +26,8 @@
     {
       "site": "https://remoteok.com",
       "sitemapUrl": "https://remoteok.com/sitemap.xml",
-      "sitemapUrls": 19902,
-      "matchedUrls": 19902,
+      "sitemapUrls": 19909,
+      "matchedUrls": 19909,
       "pagesSampled": 12,
       "pagesWithJsonLd": 12,
       "indexFilesParsed": 1,
@@ -69,7 +69,7 @@
           "url": "https://remoteok.com/work-from-home-jobs",
           "status": 200,
           "via": "fetch",
-          "bytes": 58146,
+          "bytes": 58234,
           "hasJsonLd": true,
           "blocks": 2,
           "types": [
@@ -82,7 +82,7 @@
           "url": "https://remoteok.com/digital-nomad-jobs",
           "status": 200,
           "via": "fetch",
-          "bytes": 58914,
+          "bytes": 58863,
           "hasJsonLd": true,
           "blocks": 2,
           "types": [
@@ -95,7 +95,7 @@
           "url": "https://remoteok.com/highest-paid-remote-jobs",
           "status": 200,
           "via": "fetch",
-          "bytes": 53481,
+          "bytes": 53540,
           "hasJsonLd": true,
           "blocks": 2,
           "types": [
@@ -108,7 +108,7 @@
           "url": "https://remoteok.com/most-popular-remote-jobs",
           "status": 200,
           "via": "fetch",
-          "bytes": 53569,
+          "bytes": 53481,
           "hasJsonLd": true,
           "blocks": 2,
           "types": [
@@ -121,7 +121,7 @@
           "url": "https://remoteok.com/remote-startups",
           "status": 200,
           "via": "fetch",
-          "bytes": 51941,
+          "bytes": 51853,
           "hasJsonLd": true,
           "blocks": 2,
           "types": [
@@ -160,7 +160,7 @@
           "url": "https://remoteok.com/online-teaching-jobs",
           "status": 200,
           "via": "fetch",
-          "bytes": 58736,
+          "bytes": 58675,
           "hasJsonLd": true,
           "blocks": 2,
           "types": [
@@ -173,7 +173,7 @@
           "url": "https://remoteok.com/tags",
           "status": 200,
           "via": "fetch",
-          "bytes": 53540,
+          "bytes": 53569,
           "hasJsonLd": true,
           "blocks": 2,
           "types": [
